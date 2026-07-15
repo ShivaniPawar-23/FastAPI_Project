@@ -142,4 +142,6 @@ async def create_item(item: Item):
     
 
 
-    
+@app.post("/api/") 
+async def create_api():
+    return {"message": "Hello!"}
